@@ -1,0 +1,53 @@
+book-detail.htm<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Class 10 - Digital Library</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #0b0f19; --card-bg: rgba(22, 31, 48, 0.7); --text: #f8fafc; --sub: #94a3b8; --border: rgba(255,255,255,0.1); }
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Plus Jakarta Sans', sans-serif; }
+        body { background: var(--bg); color: var(--text); }
+        nav { display:flex; justify-content:space-between; padding:20px 8%; background:rgba(11,15,25,0.9); border-bottom:1px solid var(--border); }
+        .logo { font-size:1.5rem; font-weight:800; color:#38bdf8; text-decoration:none; }
+        
+        .detail-wrapper { max-width:1000px; margin:50px auto; padding:0 20px; display:grid; grid-template-columns:300px 1fr; gap:40px; }
+        .book-cover-box { background:var(--card-bg); border:1px solid var(--border); border-radius:20px; padding:40px; text-align:center; }
+        .book-info h1 { font-size:2.2rem; margin-bottom:10px; }
+        .meta-tag { display:inline-block; padding:4px 12px; background:rgba(99,102,241,0.2); color:#6366f1; border-radius:6px; font-size:0.85rem; margin-bottom:20px; }
+        .description { color:var(--sub); line-height:1.6; margin-bottom:30px; }
+        .action-btns { display:flex; gap:15px; }
+        .btn-primary { padding:12px 25px; background:linear-gradient(90deg, #6366f1, #a855f7); color:#fff; text-decoration:none; border-radius:12px; font-weight:600; }
+        .btn-secondary { padding:12px 25px; background:var(--card-bg); border:1px solid var(--border); color:var(--text); text-decoration:none; border-radius:12px; font-weight:600; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="" class="logo"><i class="fa-solid fa-book-open-reader"></i> E-Library</a>
+        <a href="/index.html" style="color:var(--sub); text-decoration:none;"><i class="fa-solid fa-arrow-left"></i> Back to Books</a>
+    </nav>
+
+    <div class="detail-wrapper">
+        <div class="book-cover-box">
+            <i class="fa-solid fa-atom fa-6x" style="color: #38bdf8; margin-bottom: 20px;"></i>
+            <h3>Physics Class 10</h3>
+            <p style="color:var(--sub); font-size:0.85rem; margin-top:5px;">Version 2026</p>
+        </div>
+
+        <div class="book-info">
+            <span class="meta-tag">Science & Technology</span>
+            <h1>Physics Metric Textbook</h1>
+            <p class="description">
+                Comprehensive reference guide covering Light, Waves, Electricity, Magnetism, and Atomic Physics. Designed for Class 10 curriculum with step-by-step numerical solutions.
+            </p>
+
+            <div class="action-btns">
+                <a href="#" class="btn-primary"><i class="fa-solid fa-book-open"></i> Read Online PDF</a>
+                <a href="#" class="btn-secondary"><i class="fa-solid fa-download"></i> Download</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

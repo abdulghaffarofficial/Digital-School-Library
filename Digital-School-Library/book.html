@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Books - Digital Library</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #0b0f19; --card-bg: rgba(22, 31, 48, 0.7); --text: #f8fafc; --sub: #94a3b8; --border: rgba(255,255,255,0.1); --accent: #a855f7; }
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Plus Jakarta Sans', sans-serif; }
+        body { background: var(--bg); color: var(--text); }
+        nav { display:flex; justify-content:space-between; padding:20px 8%; background:rgba(11,15,25,0.9); border-bottom:1px solid var(--border); }
+        .logo { font-size:1.5rem; font-weight:800; color:#38bdf8; text-decoration:none; }
+        .nav-links { display:flex; gap:20px; list-style:none; }
+        .nav-links a { color:var(--sub); text-decoration:none; font-weight:600; }
+        .nav-links a.active, .nav-links a:hover { color:var(--accent); }
+        
+        .container { max-width:1200px; margin:40px auto; padding:0 20px; }
+        .filter-bar { display:flex; gap:15px; margin-bottom:30px; flex-wrap:wrap; }
+        .filter-btn { padding:10px 20px; background:var(--card-bg); border:1px solid var(--border); color:var(--text); border-radius:20px; cursor:pointer; }
+        .filter-btn.active { background:var(--accent); border-color:var(--accent); }
+        
+        .book-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:25px; }
+        .book-card { background:var(--card-bg); border:1px solid var(--border); padding:20px; border-radius:16px; text-align:center; }
+        .book-card h3 { margin:15px 0 5px; font-size:1.1rem; }
+        .book-card p { color:var(--sub); font-size:0.85rem; margin-bottom:15px; }
+        .btn { display:inline-block; padding:10px 15px; background:linear-gradient(90deg, #6366f1, #a855f7); color:#fff; text-decoration:none; border-radius:10px; font-size:0.9rem; font-weight:600; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo"><i class="fa-solid fa-book-open-reader"></i> E-Library</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="books.html" class="active">All Books</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Explore Book Directory</h1>
+        <br>
+        <div class="filter-bar">
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Science</button>
+            <button class="filter-btn">Mathematics</button>
+            <button class="filter-btn">Languages</button>
+            <button class="filter-btn">History</button>
+        </div>
+
+        <div class="book-grid">
+            <div class="book-card">
+                <i class="fa-solid fa-atom fa-3x" style="color: #38bdf8;"></i>
+                <h3>Physics Class 10</h3>
+                <p>Science Department</p>
+                <a href="book-detail.html" class="btn">View Details</a>
+            </div>
+            <div class="book-card">
+                <i class="fa-solid fa-calculator fa-3x" style="color: #a855f7;"></i>
+                <h3>Advanced Math</h3>
+                <p>Mathematics</p>
+                <a href="book-detail.html" class="btn">View Details</a>
+            </div>
+            <div class="book-card">
+                <i class="fa-solid fa-dna fa-3x" style="color: #22c55e;"></i>
+                <h3>Biology Special</h3>
+                <p>Medical Science</p>
+                <a href="book-detail.html" class="btn">View Details</a>
+            </div>
+            <div class="book-card">
+                <i class="fa-solid fa-globe fa-3x" style="color: #f59e0b;"></i>
+                <h3>World History</h3>
+                <p>Social Studies</p>
+                <a href="book-detail.html" class="btn">View Details</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
